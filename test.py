@@ -1,2 +1,2 @@
-age=24
+age=17
 print(age)
